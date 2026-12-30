@@ -3,9 +3,12 @@ name: Weekly CI Audit
 on:
   schedule:
     - cron: '0 6 * * 1'
+  workflow_dispatch:
 
 jobs:
   audit:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "Weekly CI audit completed"
+      - name: Weekly Audit
+        run: |
+          echo "Weekly CI audit completed"
